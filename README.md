@@ -53,6 +53,11 @@ is a judgement about usefulness first and view count second.
 `summaries.tsv` is written by hand. All three join on `video_id` — the eleven characters
 after `?v=` in a YouTube URL — never on title and never on rank order.
 
+The rankings, categories and summaries here are released under the MIT licence
+([`LICENSE`](LICENSE)) — use them, fork them, build on them. The videos themselves belong to
+their uploaders; nothing here republishes their content, only links to it with a note on
+what each one teaches.
+
 ### The columns of `videos.csv`
 
 | Column | Meaning |
