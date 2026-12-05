@@ -1,0 +1,9 @@
+# The repo root is also the working research folder, so the private files sit in the
+# same directory as the published ones and only this list keeps them apart.
+#
+# videos-ranked.csv is the hand-made source of truth. It carries one extra column,
+# joined from the author's own viewing data, that is not published. The tracked
+# videos.csv is generated from it with that column dropped — never hand-edited, so the
+# two cannot drift. LOCAL.md is the note recording that, for whoever opens the folder.
+videos-ranked.csv
+LOCAL.md
